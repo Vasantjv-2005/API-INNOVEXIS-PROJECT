@@ -1,0 +1,15 @@
+{
+  "name": "meterflow-fullstack",
+  "version": "1.0.0",
+  "description": "MeterFlow API Platform - Full Stack Application",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start.js",
+    "install-deps": "cd API-BACKEND && npm install && cd ../API-FRONTEND && npm install",
+    "backend": "cd API-BACKEND && npm run dev",
+    "frontend": "cd API-FRONTEND && npm run dev"
+  },
+  "keywords": ["api", "saas", "meterflow", "fullstack"],
+  "author": "",
+  "license": "ISC"
+}
